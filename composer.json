@@ -1,6 +1,6 @@
 {
-    "name": "wispr/orm",
-    "description": "Quarry: an explicit data mapper. You take the blocks you need; reading an object never queries.",
+    "name": "wispr/quarry",
+    "description": "Quarry: an explicit data mapper \u2014 you take the blocks you need, and reading an object never queries.",
     "type": "library",
     "license": "MIT",
     "require": {
