@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.6'
+          extensions: pdo_sqlite
+          coverage: none
+
+      # SQLite in memory: the package needs nothing else, and the query counter
+      # in the suite is what proves with() is not an N+1.
+      - name: Quarry
+        run: php tests/quarry.php

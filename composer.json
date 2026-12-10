@@ -1,0 +1,17 @@
+{
+    "name": "wispr/orm",
+    "description": "Quarry: an explicit data mapper. You take the blocks you need; reading an object never queries.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.6",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wispr\\Quarry\\": "src/"
+        }
+    },
+    "minimum-stability": "alpha",
+    "prefer-stable": true
+}
